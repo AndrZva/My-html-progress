@@ -1,0 +1,74 @@
+body {
+    font-family: Arial,Inter; /* Семейство шрифтов */
+    font-size: 18px; /* Размер основного шрифта в <p></p>  */
+    background-color: #D6FF6B; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */ 
+}
+h1{
+    animation: color-change 3s infinite;
+    font-size: 18px;
+    margin: 0;
+    padding-bottom: 0px; /* Отступ снизу */
+    padding-left: 210px; /* Отступ слева */
+    padding-top: 20px; /* Отступ сверху  */
+}
+h2{
+    font-size: 18px;
+    margin: 0;
+    padding-bottom: 20px; /* Отступ снизу */
+    padding-left: 120px; /* Отступ слева */
+    padding-top: 30px; /* Отступ сверху  */
+}
+h4 {
+    animation: color-change-title 3s infinite;
+    font-size: 26px; /* Размер шрифта в пунктах */
+    padding-left: 250px; /* Отступ слева */
+}
+p {
+    text-align:"justify"; 
+    margin: 0;
+    padding-right: 20px; /* Отступ справа */
+    padding-left: 120px; /* Отступ слева */
+}
+h5{
+    font-size: 18px;
+    text-align:"justify"; 
+    padding-top: 20px; 
+    padding-left: 200px;
+    padding-right: 250px; 
+    color: #5988FF;
+}
+ul{
+    text-align:"justify"; 
+    margin: 0;
+    padding-right: 20px; /* Отступ справа */
+    padding-left: 60px; /* Отступ слева */
+}
+ul1{
+    text-align:"justify"; 
+    margin: 0;
+    padding-right: 20px; /* Отступ справа */
+    padding-left: 60px; /* Отступ слева */ 
+}
+
+.left-image {
+    float: left
+}
+.right-image {
+    float: right
+}
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+@keyframes color-change-title {
+  0%   { color: orange; }
+  50%  { color: red; }
+  100% { color: orange; }
+}
+@keyframes color-change-good {
+  0%   { color: #5988FF; }
+  50%  { color: black; }
+  100% { color: #5988FF; }
+}
